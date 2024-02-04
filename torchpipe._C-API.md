@@ -1,2 +1,2 @@
-get_sm()
-return the cuda arch. For example, "8.6"
+**get_sm()**
+- return the cuda arch. For example, "8.6"
